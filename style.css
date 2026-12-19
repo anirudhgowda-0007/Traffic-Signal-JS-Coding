@@ -1,0 +1,11 @@
+.bg-container {
+    background-color: #86d2f2;
+    height: 100vh;
+    text-align: center;
+}
+
+.bg-container>h1 {
+    font-family: "Roboto";
+    padding: 12px;
+    font-weight: bold;
+}
