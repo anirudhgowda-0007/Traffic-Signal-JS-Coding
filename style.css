@@ -9,3 +9,14 @@
     padding: 12px;
     font-weight: bold;
 }
+.sig-section {
+    display: flex;
+    justify-content: center;
+
+}
+
+.main-box {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+}
