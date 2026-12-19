@@ -53,6 +53,11 @@
     background-color: #1f1d41;
     border-radius: 33px;
     padding: 25px;
+    display:flex;
+    flex-direction:column;
+    justify-content: space-evenly;
+    align-items: center;
+
 }
 
 #stopLight {
