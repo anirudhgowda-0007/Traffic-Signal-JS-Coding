@@ -23,3 +23,11 @@ function alertButton() {
     breakElement.style.backgroundColor = "#1f1d41"
     breakSignal.style.backgroundColor = "#4b5069"
 }
+function moveButton() {
+    breakElement.style.backgroundColor = "#1f1d41"
+    breakSignal.style.backgroundColor = "#4b5069"
+    moveElement.style.backgroundColor = "#199473";
+    moveSignal.style.backgroundColor = "#199473";
+    alertElement.style.backgroundColor = "#1f1d41"
+    alertSignal.style.backgroundColor = "#4b5069"
+}
